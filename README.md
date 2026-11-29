@@ -12,3 +12,7 @@ Proyek pengembangan aplikasi web berbasis framework Laravel dengan penerapan Ver
    ```bash
    git clone [https://github.com/USERNAME_GITHUB_KAMU/tugaspert18.git](ttps://github.com/mutiasls/tugaspert18.git)
    cd tugaspert18
+   
+## Fitur Utama
+- Halaman Beranda Laravel
+- Halaman Profil Pengembang (`/profil`)
